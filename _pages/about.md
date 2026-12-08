@@ -48,6 +48,14 @@ attractor_y: 0.43
   <h2 class="section-label">Recent works</h2>
   <div class="entries">
     <article class="entry">
+      <p class="entry-meta"><strong>Poster</strong>Dec 2026</p>
+      <div>
+        <h3 class="entry-title">Poster presentation @ <a href="https://ai4powergrids.github.io/">NeurIPS 2026 Workshop AI4PowerGrids</a> in Sydney</h3>
+        <p class="entry-desc">Encoding each timescale in its own latent space improves the accuracy, feasibility and interpretability of a behavior cloning controller for nuclear load-following — but accuracy is not safety, so we keep the optimizer in the loop.</p>
+        <div class="entry-foot"><a class="link" href="/files/poster_neurips2026_ai4powergrids.pdf">Poster</a><a class="link" href="https://arxiv.org/pdf/2610.06211">Paper</a></div>
+      </div>
+    </article>
+    <article class="entry">
       <p class="entry-meta"><strong>Paper</strong>Oct 2026</p>
       <div>
         <h3 class="entry-title">Accelerating Nonlinear MPC by Behavior Cloning with Separated Timescales: Application to Nuclear Reactor Load-Following</h3>
